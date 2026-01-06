@@ -1,0 +1,16 @@
+name: BetterDuels
+version: 1.0.0
+main: org.atrimilan.betterduels.BetterDuels
+description: A comprehensive dueling plugin for Paper Minecraft
+author: Atrimilan
+api-version: '1.21.4'
+
+permissions:
+  betterduels.use:
+    description: Use basic duel commands (challenge, accept, queue, spectate, leave)
+    default: true
+  betterduels.admin:
+    description: Create and manage kits and arenas
+    default: op
+
+# No need to add "commands", as it would conflict with the new PaperMC command registration system.

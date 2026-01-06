@@ -1,0 +1,20 @@
+# Better Duels Configuration
+
+# Countdown settings
+countdown:
+  duration: 3 # seconds
+  firework:
+    enabled: true
+    colors: true # Use random colors
+
+# Win messages
+messages:
+  victory-title: "§a§lVICTORY!"
+  victory-subtitle: "§7You won the duel!"
+  defeat-title: "§c§lDEFEAT"
+  defeat-subtitle: "§7You lost the duel!"
+
+# Storage paths (relative to plugin data folder)
+storage:
+  kits-file: "kits.yml"
+  arenas-file: "arenas.yml"
